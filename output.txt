@@ -1,0 +1,18 @@
+Cheese Dataset Analysis
+=======================
+
+1) Milk Treatment (counts, skipping missing/unknown):
+   Pasteurized: 800
+   Raw        : 115
+
+2) Organic cheeses with MoisturePercent > 41.0% (Organic==1):
+   Count: 53
+
+3) Most common MilkTypeEn among rows with a value:
+   MilkTypeEn: cow
+   Count     : 743
+
+Notes:
+ - Rows with missing values for a given calculation were omitted from that calculation.
+ - MilkTreatmentTypeEn was normalized by keywords ("pasteur" vs. "raw").
+ - MilkTypeEn was compared case-insensitively.
